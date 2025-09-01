@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#nav">
+  <!-- *************************************** start-nav**************************************** -->
+
+  <nav id="nav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <h1 class="fw-bolder"><span>T</span>ravel</h1>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-5">
+          <li class="nav-item">
+            <a class="nav-link fw-bold active" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold " href="#book">Book</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#Packages">Bakages</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#Services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#Gallary">Gallary</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#About">About</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- **********************************************end-nav**************************************************************** -->
+  <!-- **********************************************start-header**************************************************************** -->
+  <header id="home" class="">
+    <div class="d-flex align-items-center justify-content-center h-100 ">
+      <div class="home-content text-white">
+        <h2>Welcome To World</h2>
+        <h1>Visit <span class="changecontent"></span></h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae, nisi.</p>
+        <a href="#book"><button type="button" class="btn btn-outline-warning">Book Place</button></a>
+      </div>
+    </div>
+  </header>
+  <!-- ***************************************************end-home*********************************************************** -->
+  <!-- ******************************************************start-book******************************************************** -->
+  <section id="book" class="booking pb-5">
+    <div class="container">
+      <h2 class="text-center pt-5 pb-5"> <span>B</span>ook</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="book-img">
+            <img src="images/book-img-removebg-preview.png" alt="" class=" rounded-2" width="100%">
+          </div>
+        </div>
+        <div class="form col-md-6">
+          <div class="mb-3">
+            <input type="text" class="form-control input-t" id="exampleFormControlInput1" placeholder="Where To"
+              required>
+          </div>
+          <div class="mb-3">
+            <input type="number" class="form-control input-t" id="exampleFormControlInput1" placeholder="How Many"
+              required>
+          </div>
+          <div class="mb-3">
+            <input type="date" class="form-control input-t" id="exampleFormControlInput1" placeholder="Arrivals"
+              required>
+          </div>
+          <div class="mb-3">
+            <input type="date" class="form-control input-t" id="exampleFormControlInput1" placeholder="Leaving"
+              required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Enter Your Name & Details"
+              rows="8"></textarea>
+          </div>
+          <input type="submit" value="Book Now" class="submit btn-b" required>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- ***************************************************end-book*********************************************************** -->
+  <!-- ***************************************************start-Packages*********************************************************** -->
+  <section id="Packages" class="Packages my-5 py-4">
+    <div class="container">
+      <h2 class="text-capitalize text-center pt-5 pb-5"> <span>P</span>ackages</h2>
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/uk.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-capitalize">United Kingdom</h5>
+              <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut, doloribus!</p>
+                <ul class="list-unstyled gap-1 text-warning d-flex">
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star-half-stroke"></i></li>
+                <span class="text-dark ms-1">4.5/5.0</span>
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+             <a href="#book">Book Now</a>
+              <p class="mt-1">Price:<strong> $500</strong></p> 
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/france.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-capitalize">France</h5>
+              <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut, doloribus!</p>
+                <ul class="list-unstyled gap-1 text-warning d-flex">
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <span class="text-dark ms-1">5.0/5.0</span>
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+             <a href="#book">Book Now</a>
+              <p class="mt-1">Price:<strong> $800</strong></p> 
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/pakistan.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-capitalize">Pakistan</h5>
+              <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut, doloribus!</p>
+                <ul class="list-unstyled gap-1 text-warning d-flex">
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star-half-stroke"></i></li>
+                <span class="text-dark ms-1">4.5/5.0</span>
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+             <a href="#book">Book Now</a>
+              <p class="mt-1">Price:<strong> $500</strong></p> 
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/italy.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-capitalize">Italy</h5>
+              <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut, doloribus!</p>
+                <ul class="list-unstyled gap-1 text-warning d-flex">
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <span class="text-dark ms-1">5.0/5.0</span>
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+             <a href="#book">Book Now</a>
+              <p class="mt-1">Price:<strong> $600</strong></p> 
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/india.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-capitalize">india</h5>
+              <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut, doloribus!</p>
+                <ul class="list-unstyled gap-1 text-warning d-flex">
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star-half-stroke"></i></li>
+                <span class="text-dark ms-1">4.5/5.0</span>
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+             <a href="#book">Book Now</a>
+              <p class="mt-1">Price:<strong> $500</strong></p> 
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="images/us.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title text-capitalize">United States</h5>
+              <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut, doloribus!</p>
+                <ul class="list-unstyled gap-1 text-warning d-flex">
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star"></i></li>
+                <li><i class="fa-solid fa-star-half-stroke"></i></li>
+                <span class="text-dark ms-1">4.0/5.0</span>
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+             <a href="#book">Book Now</a>
+              <p class="mt-1">Price:<strong> $500</strong></p> 
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <!-- ************************************end-packages************************************************ -->
+   <!-- ******************************************start-services********************************************** -->
+    <section id="Services" class="Services pb-5">
+      <div class="container">
+        <h2 class="text-capitalize text-center pt-5 pb-5"> <span>S</span>ervices</h2>
+         <div class="row text-center gy-4">
+
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card pt-5">
+              <i class="fas fa-hotel "></i>
+              <div class="card-body">
+                <h3>Affordable Hotel</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, eaque.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card pt-5">
+              <i class="fas fa-utensils"></i>
+              <div class="card-body">
+                <h3>Food & Drinks</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, eaque.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card pt-5">
+              <i class="fas fa-bullhorn"></i>
+              <div class="card-body">
+                <h3>Safty Guide</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, eaque.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card pt-5">
+              <i class="fas fa-globe-asia"></i>
+              <div class="card-body">
+                <h3>Around The World</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, eaque.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card pt-5">
+              <i class="fas fa-plane"></i>
+              <div class="card-body">
+                <h3>Fastest Travel</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, eaque.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+
+            <div class="card pt-5">
+              <i class="fas fa-hiking"></i>
+              <div class="card-body">
+                <h3>Adventures</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, eaque.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ***********************************end-Services***************************************************** -->
+     <!-- ******************************************start-Gallary******************************************************** -->
+      <section id="Gallary" class="Gallary pb-5">
+      <div class="container">
+        <h2 class="text-capitalize text-center pt-5 pb-5"> <span>G</span>allary</h2>
+        <div class="row gy-4">
+        <div class="col-md-4">
+          <div class="">
+            <img src="images/g1.png" alt="" width="100%" class="rounded-2">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div>
+            <img src="images/g2.png" alt="" width="100%"class="rounded-2">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div>
+            <img src="images/g3.png" alt="" width="100%"class="rounded-2">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div>
+            <img src="images/g4.png" alt="" width="100%"class="rounded-2">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div>
+            <img src="images/g5.png" alt=""width="100%" class="rounded-2">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div>
+            <img src="images/g6.png" alt=""width="100%" class="rounded-2">
+          </div>
+        </div>
+        </div>
+      </div>
+      </section>
+      <!-- ************************************end-gallary********************************************** -->
+      <!-- ************************************start-about********************************************** -->
+       <section id="About" class="About pb-5">
+       <div class="container">
+        <h2 class="text-capitalize text-center pt-5 pb-5"> About<span>Us</span></h2>
+        <div class="row ">
+          <div class="col-md-6">
+            <div>
+              <img src="images/about-img.png" alt="">
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="about_content">
+            <h3>How Travel Agency Work</h3>
+            <p class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident perferendis dolorem, numquam earum at nam beatae voluptate natus consectetur facere, saepe cupiditate ut exercitationem deserunt, facilis quam perspiciatis autem iure illo harum minima. Quas, vitae aperiam laudantium alias asperiores nulla rerum, nihil eveniet perferendis sint illum accusamus officiis aliquam nam.</p>
+            <a href="" class="btn-b">Read More....</a>
+            </div>
+          </div>
+        </div>
+       </div>
+       </section>
+       <!-- ************************************end-about********************************************** -->
+      <!-- ************************************start-footer********************************************** -->
+       <footer class="text-center pt-5">
+        <div class="container">
+           <h1 class="fw-bolder"><span>T</span>ravel</h1>
+           <p>Lorem ipsum dolor,sit amet consectetur adipisicing elit.Temporibus fugiat,ipsa alias.</p>
+           <ul class="d-flex list-unstyled justify-content-center">
+            <li> <i class="fa-brands fa-twitter"></i></li>
+            <li> <i class="fa-brands fa-facebook"></i></li>
+            <li> <i class="fa-brands fa-instagram"></i> </li>
+            <li>  <i class="fa-brands fa-youtube"></i> </li>
+            <li> <i class="fa-brands fa-pinterest-p"></i> </li>
+           </ul>
+           <p>Designed By <span>Nourhan Shaban</span> </p>
+           <p></p>
+        </div>
+       </footer>
+       <a href="#" class="back-to-top d-flex align-items-center justify-content-center active">
+          
+          <i class="fa fa-arrow-up text-white"></i>
+          
+        </a>
+
+
+
+  <script src="Js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
